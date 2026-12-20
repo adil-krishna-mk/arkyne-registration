@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090b10" />
+  <meta name="description" content="Register for ARKYNE — a celebration of technology, creativity and competition." />
+  <title>ARKYNE — Participant Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="ARKYNE home"><span class="brand-mark">A<span>/</span></span><span>ARKYNE<small>TECHFEST · 2026</small></span></a>
+    <div class="top-note"><span class="live-dot"></span> REGISTRATION PORTAL <span class="top-divider">/</span> OPEN</div>
+    <a class="top-link" href="#events">EXPLORE EVENTS <span>↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE NEXT WAVE STARTS HERE</div>
+        <h1>MAKE YOUR<br><span>MOVE.</span></h1>
+        <p class="hero-intro">Ideas meet execution. Skills meet opportunity. Step into ARKYNE — a gathering of builders, thinkers and curious minds.</p>
+        <div class="hero-meta"><span>01 — REGISTER</span><span>02 — SHOW UP</span><span>03 — MAKE IT COUNT</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="core"><span>A</span><i>ARKYNE</i></div>
+        <div class="art-tag tag-top">TECH / CULTURE / IDEAS</div><div class="art-tag tag-bottom">EST. 2026</div>
+        <div class="crosshair crosshair-one"></div><div class="crosshair crosshair-two"></div>
+      </div>
+    </section>
+
+    <section class="event-strip" id="events">
+      <div class="strip-label">FIND YOUR<br>ARENA <span>↓</span></div>
+      <div class="event-preview"><span class="event-index">01</span><div><strong>TECHNICAL</strong><small>Build · Solve · Compete</small></div><span class="event-arrow">↗</span></div>
+      <div class="event-preview"><span class="event-index">02</span><div><strong>NON-TECHNICAL</strong><small>Create · Collaborate · Play</small></div><span class="event-arrow">↗</span></div>
+      <div class="event-preview"><span class="event-index">03</span><div><strong>WORKSHOPS</strong><small>Learn · Experiment · Grow</small></div><span class="event-arrow">↗</span></div>
+    </section>
+
+    <section class="registration-section" id="register">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> YOUR ENTRY POINT</div><h2>GET IN THE<br><span>GAME.</span></h2></div>
+        <p>Complete the details below to secure your place. It only takes a few minutes.</p>
+      </div>
+
+      <div class="registration-layout">
+        <aside class="steps-panel" aria-label="Registration steps">
+          <div class="steps-title">REGISTRATION FLOW <span>03 STEPS</span></div>
+          <div class="step-item active" data-step-indicator="0" aria-current="step"><b>01</b><span><strong>Your details</strong><small>Who are you?</small></span><i>●</i></div>
+          <div class="step-item" data-step-indicator="1"><b>02</b><span><strong>Review details</strong><small>Confirm your info</small></span><i>○</i></div>
+          <div class="step-item" data-step-indicator="2"><b>03</b><span><strong>Payment & proof</strong><small>UPI QR & screenshot</small></span><i>○</i></div>
+          <div class="steps-foot"><span class="lock-icon">◇</span><p>Your information and payment proof are used only for event coordination and verification.</p></div>
+        </aside>
+
+        <div class="form-panel">
+          <div class="progress-track"><span id="progressBar"></span></div>
+          <form id="registrationForm" novalidate>
+            <div class="form-step active" data-step="0">
+              <div class="form-kicker">STEP 01 / 03</div><h3 tabindex="-1">Let's get to know you.</h3><p class="form-subtitle">Start with a few basic details.</p>
+              <div class="field-grid">
+                <label class="field full"><span>NAME <em>*</em></span><input name="fullName" autocomplete="name" placeholder="Your name" required minlength="2"></label>
+                <label class="field"><span>COLLEGE CURRENTLY STUDYING <em>*</em></span><input name="college" placeholder="Institution name" required></label>
+                <label class="field"><span>GENDER <em>*</em></span><select name="gender" required><option value="">Select your gender</option><option value="male">male</option><option value="Female">Female</option><option value="Other">Other</option></select></label>
+                <label class="field full" id="genderOtherField" hidden><span>SPECIFY GENDER <em>*</em></span><input name="genderOther" placeholder="Your gender" disabled></label>
+                <label class="field full"><span>YEAR OF STUDYING <em>*</em></span><select name="year" required><option value="">Select your year</option><option value="1 yr">1 yr</option><option value="2 yr">2 yr</option><option value="3 yr">3 yr</option><option value="4 yr">4 yr</option></select></label>
+                <label class="field"><span>EMAIL ADDRESS <em>*</em></span><input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+                <label class="field"><span>PHONE NUMBER <em>*</em></span><input name="phone" type="tel" autocomplete="tel" placeholder="10-digit mobile number" required pattern="[0-9+() -]{8,16}"></label>
+                <label class="field full"><span>DEPARTMENT <em>*</em></span><select name="department" required><option value="">Select your department</option><option value="CSE">CSE</option><option value="ECE">ECE</option><option value="EEE">EEE</option><option value="ME">ME</option><option value="Civil">Civil</option><option value="CSE AI">CSE AI</option><option value="CSE Cyber Security">CSE Cyber Security</option></select></label>
+              </div>
+              <div class="form-actions"><span class="required-note"><em>*</em> Required fields</span><button class="button button-primary" type="button" data-next>CONTINUE <span>→</span></button></div>
+            </div>
+
+            <div class="form-step" data-step="1">
+              <div class="form-kicker">STEP 02 / 03</div><h3 tabindex="-1">Check your details.</h3><p class="form-subtitle">Confirm your information before proceeding to payment.</p>
+              <div class="review-card" id="reviewCard"></div>
+              <label class="consent"><input type="checkbox" name="consent" required><span>I confirm that the information provided is accurate and agree to be contacted about ARKYNE event updates.</span></label>
+              <p class="inline-error" id="consentError" role="alert"></p>
+              <div class="form-actions"><button class="button button-ghost" type="button" data-back>← BACK</button><button class="button button-primary" type="button" data-next enterkeyhint="next">PROCEED TO PAYMENT <span>→</span></button></div>
+            </div>
+
+            <div class="form-step" data-step="2">
+              <div class="form-kicker">STEP 03 / 03</div><h3 tabindex="-1">Complete your payment.</h3><p class="form-subtitle">Scan the UPI QR code below, then enter your transaction ID and upload the payment screenshot.</p>
+              <div class="payment-layout">
+                <div class="qr-card">
+                  <div class="qr-frame">
+                    <img id="upiQrImage" src="upi-qr.png" alt="UPI payment QR code for ARKYNE registration" />
+                    <div class="qr-placeholder" id="qrPlaceholder" hidden>
+                      <span class="qr-placeholder-mark">QR</span>
+                      <strong>UPI QR CODE</strong>
+                      <small>Place <code>upi-qr.png</code> in this folder to display your QR code.</small>
+                    </div>
+                  </div>
+                  <div class="qr-meta">
+                    <span class="qr-badge">UPI ACCEPTED</span>
+                    <small>GPay · PhonePe · Paytm · BHIM</small>
+                  </div>
+                </div>
+
+                <div class="payment-fields">
+                  <div class="field">
+                    <label class="field-label" for="transactionId">TRANSACTION ID / UTR <em>*</em></label>
+                    <input id="transactionId" name="transactionId" type="text" placeholder="e.g. 432156789012" required minlength="6" maxlength="64" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" aria-describedby="transactionIdHelp transactionIdError">
+                    <span class="field-hint" id="transactionIdHelp">Enter the UTR / reference ID from your UPI payment receipt (6–64 characters).</span>
+                    <p class="inline-error" id="transactionIdError" role="alert"></p>
+                  </div>
+
+                  <div class="field">
+                    <label class="field-label" for="paymentScreenshot">PAYMENT SCREENSHOT <em>*</em></label>
+                    <div class="upload-box" id="uploadBox">
+                      <input id="paymentScreenshot" name="paymentScreenshot" class="visually-hidden" type="file" accept="image/*" required aria-describedby="uploadWarning uploadHelp screenshotError">
+                      <label class="upload-trigger" for="paymentScreenshot" id="uploadTrigger">
+                        <span class="upload-icon" aria-hidden="true">↑</span>
+                        <strong>Click to upload or drag &amp; drop screenshot</strong>
+                        <small id="uploadHelp">All image formats accepted (PNG, JPG, WEBP, HEIC, GIF, BMP, TIFF, AVIF, etc.) · Max 5 MB</small>
+                      </label>
+                      <div class="upload-preview" id="uploadPreview" hidden>
+                        <img id="screenshotPreviewImg" alt="Selected payment screenshot preview" />
+                        <div class="upload-preview-info">
+                          <strong id="screenshotFileName"></strong>
+                          <small id="screenshotFileSize"></small>
+                          <div class="upload-preview-actions">
+                            <label class="mini-action" for="paymentScreenshot">CHANGE</label>
+                            <button class="mini-action mini-danger" type="button" id="removeScreenshotBtn">REMOVE</button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <p class="upload-warning" id="uploadWarning"><strong>⚠ Images only:</strong> Only image files are allowed to be uploaded to Google Drive (all image formats supported). Videos, PDFs, audio, and other files are not permitted.</p>
+                    <p class="inline-error" id="screenshotError" role="alert"></p>
+                  </div>
+                </div>
+              </div>
+              <div class="form-actions"><button class="button button-ghost" type="button" data-back>← BACK</button><button class="button button-primary" type="submit" id="submitButton">SUBMIT REGISTRATION <span>↗</span></button></div>
+            </div>
+          </form>
+          <div class="success-state" id="successState" hidden><div class="success-symbol">✓</div><div class="form-kicker">REGISTRATION RECEIVED</div><h3>You're on the list.</h3><p>Your registration and payment proof have been submitted. Keep an eye on your inbox for event updates once your payment is verified.</p><button class="button button-ghost" type="button" onclick="window.location.reload()">BACK TO HOME ↗</button></div>
+          <div class="form-footer"><span>ARKYNE © 2026</span><span>BUILT FOR THE CURIOUS <b>✳</b></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>ARKYNE / 2026</span><span>THINK DIFFERENT. BUILD WHAT'S NEXT.</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
